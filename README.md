@@ -25,3 +25,7 @@ Open an **[issue](https://github.com/djrtykow/not-another-space-game-download/is
 - which version (at the bottom of the title screen)
 - what you were doing, and what happened
 - if it crashed or stuttered: add the newest file from the `logs` folder in the folder above
+
+## Rights
+
+Free to download and play. All other rights are reserved, see [LICENSE](LICENSE).
