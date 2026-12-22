@@ -8,8 +8,8 @@ A space survivors-like for Windows, still in the making. Thanks for testing!
 2. Unzip it and start `NotAnotherSpaceGame.exe`. Nothing has to be installed.
 3. If Windows says it protected your PC: click "More info", then "Run anyway". The program isn't signed yet.
 
-WASD moves, the mouse aims, weapons fire on their own. Space is Phase Shift: nothing can hit
-you for a moment. All keys can be changed in Settings.
+WASD moves, the mouse aims, weapons fire on their own. Hold Space to boost while you have
+energy. Shift is Phase Shift: nothing can hit you for a moment. All keys can be changed in Settings.
 
 If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try Ultra.
 
