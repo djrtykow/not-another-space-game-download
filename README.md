@@ -16,7 +16,7 @@ If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try
 ## Your progress
 
 The game saves by itself, and a newer version picks up where the last one stopped. The files are in
-`%APPDATA%\Godot\app_userdata\Space Survivors`. Delete that folder to start fresh.
+`%APPDATA%\Godot\app_userdata\Space Survivors`. To start over, use Settings > Game > Reset.
 
 ## Found a problem, or have an idea?
 
