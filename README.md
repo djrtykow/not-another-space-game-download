@@ -1,0 +1,27 @@
+# Not Another Space Game... (test versions)
+
+A space survivors-like for Windows, still in the making. Thanks for testing!
+
+## Play
+
+1. Open **[Releases](https://github.com/djrtykow/not-another-space-game-download/releases/latest)** and download `NotAnotherSpaceGame-windows.zip`.
+2. Unzip it and start `NotAnotherSpaceGame.exe`. Nothing has to be installed.
+3. If Windows says it protected your PC: click "More info", then "Run anyway". The program isn't signed yet.
+
+WASD moves, the mouse aims, weapons fire on their own. Space is Phase Shift: nothing can hit
+you for a moment. All keys can be changed in Settings.
+
+If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try Ultra.
+
+## Your progress
+
+The game saves by itself, and a newer version picks up where the last one stopped. The files are in
+`%APPDATA%\Godot\app_userdata\Space Survivors`. Delete that folder to start fresh.
+
+## Found a problem, or have an idea?
+
+Open an **[issue](https://github.com/djrtykow/not-another-space-game-download/issues/new)** and say:
+
+- which version (at the bottom of the title screen)
+- what you were doing, and what happened
+- if it crashed or stuttered: add the newest file from the `logs` folder in the folder above
