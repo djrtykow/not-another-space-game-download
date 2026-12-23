@@ -1,6 +1,8 @@
-# Not Another Space Game... (test versions)
+# One More Sector: Space Swarm (test versions)
 
 A space survivors-like for Windows, still in the making. Thanks for testing!
+
+The game used to be called "Not Another Space Game...". Version 0.8.6 still shows that name; the next one brings the new name.
 
 ## Play
 
@@ -12,6 +14,17 @@ WASD moves, the mouse aims, weapons fire on their own. Hold Space to boost while
 energy. Shift is Phase Shift: nothing can hit you for a moment. All keys can be changed in Settings.
 
 If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try Ultra.
+
+## What's new
+
+Latest version: **0.8.6** (December 22, 2026)
+
+- Boost: hold Space to fly faster while you have energy
+- All enemies rebuilt with much more detail
+- Calmer sector starts, and a warp gate that waits 60 seconds
+- Zoom with the mouse wheel, and level-ups you can skip
+
+**[See all changes](CHANGELOG.md)**, back to the first prototype.
 
 ## Your progress
 
