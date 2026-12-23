@@ -4,6 +4,39 @@ What changed in One More Sector: Space Swarm (called "Not Another Space Game..."
 happened before the first one. Times are US Eastern. You can download each version under
 **[Releases](https://github.com/djrtykow/one-more-sector-download/releases)**.
 
+## 0.8.15 - 2026-12-23
+
+**New**
+- The game has a new name, One More Sector: Space Swarm, and a new icon.
+- Lock-on: right-click an enemy, rock, wreck or station, and every weapon that aims by itself goes for it.
+- Contracts, open after your first boss: 11 ways to make a run harder for more Salvage.
+- Stars for bosses, with or without contracts. They buy skins for your ships.
+- More than 100 achievements.
+- Five timed objectives: rescue pod, freighter escort, relay beacon, ore giant and wanted target.
+- Pirates in ships of their own.
+- Elites learn a new trick on every map.
+- Shock, Fracture and Corrosive Rounds. You pick one kind of ammo per run, and each kind has a finishing upgrade.
+- Mini Nuke evolution for the Heavy Torpedo, and nine more Hangar upgrades.
+- A new compendium with 3D models, tips and a chart of which weapons go well together.
+- The mouse wheel zooms the Hangar, the map and the other big menus.
+
+**Changed**
+- Bosses arrive after 4 minutes instead of 5.
+- The later sectors are harder, with tougher bosses, stations and objectives.
+- Elites hit much harder up close. After a hit you are safe for 0.85 seconds instead of 1.
+- Every weapon hits two enemy states harder, and chilled enemies shatter.
+- Ships differ more in speed, handling and boost.
+- Evolutions come up by chance once a weapon is full, and small rewards join the level-up cards late in a run.
+- Smugglers have more health and a shield.
+- Docking at a trade outpost no longer hurts.
+- Stronger: Orbit Drones, Arc Coil, Gatling Gun, Scatter Cannon, Point Defense. Weaker: Sentry Pods.
+- All menus share one look.
+
+**Fixed**
+- A crash can no longer destroy your save, and closing the game during a run keeps the Salvage earned.
+- Text that ran out of level-up cards and boxes.
+- One elite made every later fire burn stronger.
+
 ## 0.8.6 - 2026-12-22
 
 **New**

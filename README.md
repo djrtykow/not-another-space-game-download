@@ -2,27 +2,29 @@
 
 A space survivors-like for Windows, still in the making. Thanks for testing!
 
-The game used to be called "Not Another Space Game...". Version 0.8.6 still shows that name; the next one brings the new name.
+The game used to be called "Not Another Space Game...". Versions up to 0.8.6 still show that name.
 
 ## Play
 
-1. Open **[Releases](https://github.com/djrtykow/one-more-sector-download/releases/latest)** and download `NotAnotherSpaceGame-windows.zip`.
-2. Unzip it and start `NotAnotherSpaceGame.exe`. Nothing has to be installed.
+1. Open **[Releases](https://github.com/djrtykow/one-more-sector-download/releases/latest)** and download `OneMoreSector-windows.zip`.
+2. Unzip it and start `OneMoreSector.exe`. Nothing has to be installed.
 3. If Windows says it protected your PC: click "More info", then "Run anyway". The program isn't signed yet.
 
 WASD moves, the mouse aims, weapons fire on their own. Hold Space to boost while you have
-energy. Shift is Phase Shift: nothing can hit you for a moment. All keys can be changed in Settings.
+energy. Shift is Phase Shift: nothing can hit you for a moment. Right-click locks your weapons
+onto a target. All keys can be changed in Settings.
 
 If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try Ultra.
 
 ## What's new
 
-Latest version: **0.8.6** (December 22, 2026)
+Latest version: **0.8.15** (December 23, 2026)
 
-- Boost: hold Space to fly faster while you have energy
-- All enemies rebuilt with much more detail
-- Calmer sector starts, and a warp gate that waits 60 seconds
-- Zoom with the mouse wheel, and level-ups you can skip
+- New name and icon
+- Lock onto a target with a right-click
+- Contracts, Stars and skins, and more than 100 achievements
+- Timed objectives, pirates, and elites with a new trick on every map
+- Bosses after 4 minutes, and harder late sectors
 
 **[See all changes](CHANGELOG.md)**, back to the first prototype.
 
