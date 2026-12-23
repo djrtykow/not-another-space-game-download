@@ -2,7 +2,7 @@
 
 What changed in One More Sector: Space Swarm (called "Not Another Space Game..." up to version 0.8.6), newest first. Every version for testers is listed, and below them what
 happened before the first one. Times are US Eastern. You can download each version under
-**[Releases](https://github.com/djrtykow/not-another-space-game-download/releases)**.
+**[Releases](https://github.com/djrtykow/one-more-sector-download/releases)**.
 
 ## 0.8.6 - 2026-12-22
 

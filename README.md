@@ -6,7 +6,7 @@ The game used to be called "Not Another Space Game...". Version 0.8.6 still show
 
 ## Play
 
-1. Open **[Releases](https://github.com/djrtykow/not-another-space-game-download/releases/latest)** and download `NotAnotherSpaceGame-windows.zip`.
+1. Open **[Releases](https://github.com/djrtykow/one-more-sector-download/releases/latest)** and download `NotAnotherSpaceGame-windows.zip`.
 2. Unzip it and start `NotAnotherSpaceGame.exe`. Nothing has to be installed.
 3. If Windows says it protected your PC: click "More info", then "Run anyway". The program isn't signed yet.
 
@@ -33,7 +33,7 @@ The game saves by itself, and a newer version picks up where the last one stoppe
 
 ## Found a problem, or have an idea?
 
-Open an **[issue](https://github.com/djrtykow/not-another-space-game-download/issues/new)** and say:
+Open an **[issue](https://github.com/djrtykow/one-more-sector-download/issues/new)** and say:
 
 - which version (at the bottom of the title screen)
 - what you were doing, and what happened
