@@ -4,6 +4,20 @@ What changed in One More Sector: Space Swarm (called "Not Another Space Game..."
 happened before the first one. Times are US Eastern. You can download each version under
 **[Releases](https://github.com/djrtykow/one-more-sector-download/releases)**.
 
+## 0.8.40 - 2026-12-24
+
+**Changed**
+- Burning and acid shots no longer leave anything on the ground. Only a few weapons and upgrades made for it do, such as Sunburst Missiles, Napalm, Mini Nuke and Firestorm.
+- What those leave hurts enemies and your own ship, and yours now takes about twice as much as before.
+
+**Fixed**
+- Sounds are no longer cut off in big fights, above all the low hull warning.
+- Rocks and wrecks at the edge of the map are always solid and visible.
+- Leaping bosses, blinking elites and your missiles work properly across the edge of the map.
+- The pause menu keeps its size when your upgrades have long descriptions.
+- Messages no longer cover each other or "Press E to dock".
+- A damaged save file no longer stops the game. What can still be read is kept.
+
 ## 0.8.38 - 2026-12-23
 
 **New**

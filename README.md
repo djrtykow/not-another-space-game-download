@@ -18,15 +18,14 @@ If it runs slowly, set Settings > Graphics > Quality to Low. On a strong PC, try
 
 ## What's new
 
-Latest version: **0.8.38** (December 23, 2026)
+Latest version: **0.8.40** (December 24, 2026)
 
-- Full controller support, and firing by hand if you like
-- Weapons choose their targets much better
-- Real flames, acid and explosions, on ships and enemies too
-- Your own fire, acid and radiation can hurt you now
-- A new weapon in sector 5, and new attacks for the first two bosses
-- A ship viewer in the main menu, and a ship screen that explains everything
-- Softer sounds
+- Burning and acid shots leave nothing on the ground any more, only weapons and upgrades made for it do
+- What those leave hurts enemies and your own ship alike
+- Sounds are no longer cut off in big fights
+- Many fixes from a long night of testing
+
+New in 0.8.38: controller support, better targeting, real flames and explosions, a new weapon in sector 5.
 
 **[See all changes](CHANGELOG.md)**, back to the first prototype.
 
