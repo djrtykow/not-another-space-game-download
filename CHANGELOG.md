@@ -4,6 +4,37 @@ What changed in One More Sector: Space Swarm (called "Not Another Space Game..."
 happened before the first one. Times are US Eastern. You can download each version under
 **[Releases](https://github.com/djrtykow/one-more-sector-download/releases)**.
 
+## 0.8.38 - 2026-12-23
+
+**New**
+- Controllers work everywhere, in flight and in every menu: Xbox, PlayStation, Steam and Switch. Every button can be changed.
+- You can fire by hand if you like: Settings > Controls > Firing. Self-aiming weapons then go for what you click.
+- Weapons that fire by themselves choose their targets much better.
+- A new weapon waits in sector 5. Weapons you haven't found yet show as ??? in all menus.
+- Attacks look like what they are: flames, bubbling acid, fireballs, shock fronts and real beams instead of circles.
+- Burning, acid, ice, shock and cracks show on the hull itself, on your ship, enemies and bosses.
+- When you lose, your ship breaks into its own pieces, with an explosion like in space.
+- Turn, zoom and flip through your ships in the main menu, and look at your ship during a level-up.
+- Point at anything on the ship screen (Tab) and it explains itself.
+- Events cross the screen with a banner and a sound of their own, then a marker shows the way.
+- Helpers for easier controls, and a tab with text size, danger color and game speed.
+- Every ship and enemy has a real underside and more detail.
+
+**Changed**
+- Careful: your own fire, acid and radiation hurt your ship too now.
+- Fire and acid from enemies stick to your ship for a while.
+- The first two bosses have two new attacks each, so flying straight away no longer works.
+- The Heavy Torpedo can be found from sector 4 on.
+- Smugglers wait longer at their gate, so you have a last chance to stop them.
+- Weapons show their fire rate in shots per minute.
+- Softer sounds without stray peaks, new warnings for shield and hull, and a volume slider for them.
+- Big news, such as a beaten boss, stays long enough to read.
+- The old pixel look is gone.
+
+**Fixed**
+- Missiles circled some targets without ever hitting them.
+- Text and buttons that overlapped in several menus.
+
 ## 0.8.15 - 2026-12-23
 
 **New**
