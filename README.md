@@ -45,3 +45,5 @@ Open an **[issue](https://github.com/djrtykow/one-more-sector-download/issues/ne
 ## Rights
 
 Free to download and play. All other rights are reserved, see [LICENSE](LICENSE).
+
+The game collects nothing about you, see the [privacy policy](PRIVACY.md).
